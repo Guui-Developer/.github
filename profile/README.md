@@ -8,6 +8,8 @@ OneBite는 깊고 무거운 학습 이전에 "이런 것도 있구나!" 하는 �
 
 ### 지식 분류 체계 (카테고리 관리)
 
+<img width="498" height="725" alt="image" src="https://github.com/user-attachments/assets/1c3e57af-786f-4200-a2c7-1828bebdd7d2" />
+
 데이터를 구조화하여 필요한 정보를 빠르게 탐색할 수 있는 지식 지도를 제공합니다.
 
 - **지식 그룹**: 공통 CS, 프로그래밍 언어, 데브옵스 등 대주제를 설정하여 학습 방향을 정의합니다.
